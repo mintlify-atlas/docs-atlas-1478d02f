@@ -1,0 +1,195 @@
+{
+  "projectType": "general",
+  "projectName": "Technical Knowledge Base",
+  "projectDescription": "Comprehensive technical study notes covering Java, Spring, MySQL, algorithms, distributed systems, and interview preparation",
+  "theme": "sequoia",
+  "primaryColor": "#2563eb",
+  "lightColor": "#3b82f6",
+  "darkColor": "#1e40af",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Overview",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": ["introduction", "repository-setup"]
+          }
+        ]
+      },
+      {
+        "tab": "Java & Spring",
+        "groups": [
+          {
+            "group": "Java Fundamentals",
+            "pages": [
+              "java/basics",
+              "java/oop",
+              "java/collections",
+              "java/generics",
+              "java/io",
+              "java/reflection",
+              "java/multithreading"
+            ]
+          },
+          {
+            "group": "JVM",
+            "pages": [
+              "java/jvm/memory-model",
+              "java/jvm/gc",
+              "java/jvm/class-loading"
+            ]
+          },
+          {
+            "group": "Concurrency",
+            "pages": [
+              "java/juc/fundamentals",
+              "java/juc/thread-pool",
+              "java/juc/concurrent-collections"
+            ]
+          },
+          {
+            "group": "Spring Framework",
+            "pages": [
+              "spring/ioc-di",
+              "spring/aop",
+              "spring/mvc",
+              "spring/boot"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Database",
+        "groups": [
+          {
+            "group": "MySQL Fundamentals",
+            "pages": [
+              "mysql/basics",
+              "mysql/sql-queries",
+              "mysql/joins"
+            ]
+          },
+          {
+            "group": "Advanced MySQL",
+            "pages": [
+              "mysql/indexing",
+              "mysql/optimization",
+              "mysql/transactions",
+              "mysql/sharding"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Algorithms",
+        "groups": [
+          {
+            "group": "Data Structures",
+            "pages": [
+              "algorithms/binary-tree",
+              "algorithms/graph"
+            ]
+          },
+          {
+            "group": "Algorithm Techniques",
+            "pages": [
+              "algorithms/binary-search",
+              "algorithms/sorting",
+              "algorithms/dynamic-programming",
+              "algorithms/kmp",
+              "algorithms/prefix-sum",
+              "algorithms/monotonic-stack"
+            ]
+          },
+          {
+            "group": "Practice",
+            "pages": [
+              "algorithms/common-problems",
+              "algorithms/templates"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Tools & DevOps",
+        "groups": [
+          {
+            "group": "Development Tools",
+            "pages": [
+              "tools/git",
+              "tools/maven",
+              "tools/docker",
+              "tools/idea"
+            ]
+          },
+          {
+            "group": "Middleware",
+            "pages": [
+              "tools/redis",
+              "tools/mq",
+              "tools/mybatis"
+            ]
+          },
+          {
+            "group": "Linux",
+            "pages": [
+              "linux/basics",
+              "linux/performance"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "System Design",
+        "groups": [
+          {
+            "group": "Distributed Systems",
+            "pages": [
+              "distributed/service-discovery",
+              "distributed/kubernetes"
+            ]
+          },
+          {
+            "group": "Scenarios",
+            "pages": [
+              "design/common-scenarios"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Interview Prep",
+        "groups": [
+          {
+            "group": "Interview Resources",
+            "pages": [
+              "interview/guide",
+              "interview/question-bank",
+              "interview/experiences"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Comprehensive Java and Spring framework tutorials",
+    "In-depth MySQL optimization and performance tuning guides",
+    "Algorithm and data structure implementations with templates",
+    "Distributed systems and middleware documentation",
+    "Real interview questions and preparation materials",
+    "Linux system administration and performance optimization"
+  ],
+  "publicApiSurface": [
+    "Java fundamentals (OOP, collections, IO, reflection, multithreading)",
+    "JVM internals (memory model, garbage collection, class loading)",
+    "Spring Framework (IoC/DI, AOP, MVC, Spring Boot)",
+    "MySQL (queries, indexing, optimization, transactions, sharding)",
+    "Algorithms (binary tree, graph, sorting, dynamic programming, KMP)",
+    "Development tools (Git, Maven, Docker, Redis, MQ, MyBatis)",
+    "Linux administration and performance tuning",
+    "Distributed systems (service discovery, Kubernetes)",
+    "Interview preparation materials and question banks"
+  ]
+}
